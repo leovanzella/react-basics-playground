@@ -1,10 +1,14 @@
 import './App.css';
+import logo from './images/logo.svg';
 
 function App() {
   return (
-    <div>
-      <header>
-
+    <div className='App'>
+      <header className='App-header'>
+        <div className='logo'>
+          <img src={logo} alt='logo' />
+          <p> <strong>Alura</strong> books</p>
+        </div>
       </header>
     </div>
   );
