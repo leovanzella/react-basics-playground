@@ -6,13 +6,11 @@ const icones = [perfil, sacola];
 
 function IconsHeader() {
   return (
-    <div>
-      <ul className='icones'>
-        {icones.map((icone) => (
-          <li className='icone'><img src={icone} alt='icon' /></li>
-        ))}
-      </ul>
-    </div>
+    <ul className='icones'>
+      {icones.map((icone) => (
+        <li className='icone'><img src={icone} alt='icon' /></li>
+      ))}
+    </ul>
   );
 }
 
